@@ -13,7 +13,7 @@ At **GymStore**, we offer you a wide variety of quality sports products to help 
 - John Jairo Montoya Moreno
 - Daniel Alberto Posada Murillo
 
-
-# **Deliverable**
-# **Programming style guide**
-# **Programming rules**
+# **Content**
+- **Deliverable**
+- **Programming style guide**
+- **Programming rules**
